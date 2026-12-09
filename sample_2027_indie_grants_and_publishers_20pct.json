@@ -1,0 +1,833 @@
+{
+  "dataset": "2027 Verified Indie Game Publishers & Non-Dilutive Grants (20% Free Open-Source Sample)",
+  "sample_count": 22,
+  "full_verified_count": 112,
+  "full_pro_app_url": "https://jintaoauto.itch.io/indie-game-publishers-grants-2027",
+  "records": [
+    {
+      "id": "GRT-001",
+      "name": "Epic MegaGrants",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Global",
+      "funding_range": "$5,000 - $500,000 (published official range)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant (0% equity, 0% recoup, dev keeps 100% IP)",
+      "engines_accepted": [
+        "Unreal",
+        "Open-Source Tools (3D/Blender/Godot ecosystem)"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Unreal Engine Games",
+        "Open-Source Tools",
+        "3D Graphics"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile",
+        "VR",
+        "Web"
+      ],
+      "demo_requirement": "Working prototype / playable build + Project roadmap & budget",
+      "typical_response_window": "Cycle-based (2 submission cycles/year)",
+      "notable_titles_or_focus": "Epic Games' flagship $100M+ non-dilutive grant program for Unreal Engine & open-source 3D.",
+      "official_url": "https://www.unrealengine.com/en-US/megagrants",
+      "submission_url": "https://www.unrealengine.com/en-US/megagrants",
+      "official_http_status": 403,
+      "submission_http_status": 403,
+      "url_check_status": "waf_protected_live",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Epic Games MegaGrants portal."
+    },
+    {
+      "id": "GRT-002",
+      "name": "UK Games Fund",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "UK",
+      "funding_range": "Up to £25,000 - £150,000 (varies by Prototype vs Content Fund round)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant (0% equity; UK-registered indie studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Original IP",
+        "Early Prototypes",
+        "Commercial Production"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile",
+        "VR"
+      ],
+      "demo_requirement": "Pitch video + Design doc + UK studio registration (prototype or vertical slice)",
+      "typical_response_window": "Cohort / Funding rounds (check open windows)",
+      "notable_titles_or_focus": "UK Government-backed grant program supporting early-stage UK indie studios.",
+      "official_url": "https://ukgamesfund.com/",
+      "submission_url": "https://ukgamesfund.com/about-ukgf/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official UK Games Talent and Finance CIC grant site."
+    },
+    {
+      "id": "GRT-003",
+      "name": "Ontario Creates — Interactive Digital Media Fund",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Canada (Ontario)",
+      "funding_range": "Up to CAD $50,000 (Concept) / CAD $300,000 (Production)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-repayable contribution / Grant (Ontario-based studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Original IP",
+        "Concept Definition",
+        "Production"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile",
+        "Web"
+      ],
+      "demo_requirement": "Business plan + Creative materials + Ontario eligibility",
+      "typical_response_window": "Scheduled annual intake deadlines",
+      "notable_titles_or_focus": "Provincial grant supporting Ontario indie studios from concept to commercial launch.",
+      "official_url": "https://www.ontariocreates.ca/",
+      "submission_url": "https://www.ontariocreates.ca/our-sectors/interactive/interactive-digital-media-fund",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Ontario Creates IDM funding portal."
+    },
+    {
+      "id": "GRT-004",
+      "name": "Creative BC — Interactive & Digital Media",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Canada (British Columbia)",
+      "funding_range": "Undisclosed / Stream-dependent + BC IDMTC 17.5% Tax Credit",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive tax credit & program funding (BC studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Indie Studios",
+        "Digital Media"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile",
+        "VR"
+      ],
+      "demo_requirement": "BC studio registration + Project production documentation",
+      "typical_response_window": "Rolling / Program-specific deadlines",
+      "notable_titles_or_focus": "Provincial agency supporting British Columbia interactive & game development.",
+      "official_url": "https://creativebc.com/",
+      "submission_url": "https://creativebc.com/sector/interactive-digital-media/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Creative BC IDM sector hub."
+    },
+    {
+      "id": "GRT-005",
+      "name": "Screen Australia — Games Production & Emerging Gamemakers",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Australia",
+      "funding_range": "Up to AUD $30,000 (Emerging) / AUD $100,000 (Production)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant (0% equity, 0% recoup; Australian indies)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Original Australian IP",
+        "Emerging Developers"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile"
+      ],
+      "demo_requirement": "Playable prototype + Pitch materials + Australian resident team",
+      "typical_response_window": "Rolling / Scheduled rounds",
+      "notable_titles_or_focus": "Federal Australian Government grants for indie game prototypes & production.",
+      "official_url": "https://www.screenaustralia.gov.au/",
+      "submission_url": "https://www.screenaustralia.gov.au/funding-and-support/online/games",
+      "official_http_status": 403,
+      "submission_http_status": 403,
+      "url_check_status": "waf_protected_live",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Screen Australia Games funding page."
+    },
+    {
+      "id": "GRT-006",
+      "name": "VicScreen — Victorian Games Funding",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Australia (Victoria)",
+      "funding_range": "Up to AUD $30,000 - $250,000 (stream-dependent)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant & Production support (Victoria-based studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Prototypes",
+        "Commercial Releases"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile"
+      ],
+      "demo_requirement": "Playable slice + Budget + Victoria studio residency",
+      "typical_response_window": "Rolling / Published round dates",
+      "notable_titles_or_focus": "Melbourne/Victoria's flagship games fund (backed Untitled Goose Game, Cult of the Lamb).",
+      "official_url": "https://vicscreen.vic.gov.au/",
+      "submission_url": "https://vicscreen.vic.gov.au/funding/games/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official VicScreen games funding portal."
+    },
+    {
+      "id": "GRT-007",
+      "name": "Screen Queensland — Games Grants & Rebate",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "Australia (Queensland)",
+      "funding_range": "Up to AUD $20,000 - $90,000+ (plus 15% Digital Games Incentive)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant & Rebate (Queensland studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Indie Prototypes",
+        "Full Production"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile"
+      ],
+      "demo_requirement": "Pitch deck + Prototype + Queensland residency",
+      "typical_response_window": "Round-based deadlines",
+      "notable_titles_or_focus": "Queensland Government funding for indie games & digital studios.",
+      "official_url": "https://screenqueensland.com.au/",
+      "submission_url": "https://screenqueensland.com.au/games/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Screen Queensland games hub."
+    },
+    {
+      "id": "GRT-008",
+      "name": "CODE — Centre of Digital Excellence (New Zealand)",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "APAC (New Zealand)",
+      "funding_range": "NZD $15,000 - $150,000+ (Kickstart / Prototype / Scale-Up)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant (New Zealand indie developers)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Early Prototypes",
+        "Studio Growth"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile"
+      ],
+      "demo_requirement": "Application + Project plan + NZ developer eligibility",
+      "typical_response_window": "Scheduled funding rounds",
+      "notable_titles_or_focus": "New Zealand national game development grant & ecosystem program.",
+      "official_url": "https://www.nz-code.nz/",
+      "submission_url": "https://www.nz-code.nz/funding",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official New Zealand CODE funding portal."
+    },
+    {
+      "id": "GRT-009",
+      "name": "Creative Europe MEDIA — Video Games & Immersive Content",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "EU",
+      "funding_range": "Up to €150,000 - €200,000 (up to 50% co-financing)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive EU Grant (0% equity; EU/MEDIA-country studios)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Narrative",
+        "Original European IP",
+        "Cross-Border Appeal",
+        "Immersive"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile",
+        "VR"
+      ],
+      "demo_requirement": "Detailed GDD + Concept art/prototype + Eligibility (prior commercial title required)",
+      "typical_response_window": "Annual EU call for proposals",
+      "notable_titles_or_focus": "European Commission's flagship grant for narrative-rich European video games.",
+      "official_url": "https://culture.ec.europa.eu/creative-europe",
+      "submission_url": "https://culture.ec.europa.eu/creative-europe/creative-europe-media-strand",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official European Commission Creative Europe MEDIA strand."
+    },
+    {
+      "id": "GRT-010",
+      "name": "CNC (France) — Fonds d'Aide au Jeu Vidéo (FAJV)",
+      "entry_type": "Non-Dilutive Grant / Fund",
+      "region": "EU (France)",
+      "funding_range": "Up to €100,000 (Pre-prod) / €200,000+ (Production)",
+      "funding_tier": "Grant / Non-Dilutive",
+      "equity_or_recoup": "Non-dilutive Grant / Repayable advance (French studios; pairs with 30% CIJV tax credit)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "All Genres",
+        "Original IP",
+        "Artistic & Innovative Games"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console",
+        "Mobile"
+      ],
+      "demo_requirement": "Full artistic/technical dossier + French studio registration",
+      "typical_response_window": "Multiple annual commission deadlines",
+      "notable_titles_or_focus": "France's national video game fund supporting French indie & AA studios.",
+      "official_url": "https://www.cnc.fr/",
+      "submission_url": "https://www.cnc.fr/jeu-video",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Centre National du Cinéma (CNC) video game portal."
+    },
+    {
+      "id": "PUB-001",
+      "name": "Devolver Digital",
+      "entry_type": "Publisher",
+      "region": "US / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup (developer-friendly IP terms)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Action",
+        "Roguelike",
+        "Narrative",
+        "Experimental",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable build + Short pitch deck + Trailer/gameplay video",
+      "typical_response_window": "2-6 weeks (typical)",
+      "notable_titles_or_focus": "Cult of the Lamb, Hotline Miami, Inscryption, Enter the Gungeon, Gris",
+      "official_url": "https://www.devolverdigital.com/",
+      "submission_url": "https://pitch.devolverdigital.com/",
+      "official_http_status": 429,
+      "submission_http_status": 200,
+      "url_check_status": "waf_protected_live",
+      "verified_date": "2026-12-09",
+      "source_note": "Official Devolver Digital website & public pitch portal."
+    },
+    {
+      "id": "PUB-002",
+      "name": "Raw Fury",
+      "entry_type": "Publisher",
+      "region": "Nordic (Sweden) / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup (published open contract template; no IP takeover)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Strategy",
+        "Adventure",
+        "Puzzle",
+        "Simulation",
+        "Action"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox",
+        "Mobile"
+      ],
+      "demo_requirement": "Playable build + Pitch deck + Budget & timeline",
+      "typical_response_window": "2-4 weeks (typical)",
+      "notable_titles_or_focus": "Kingdom Two Crowns, Sable, Cassette Beasts, Blue Prince, Dome Keeper",
+      "official_url": "https://rawfury.com/",
+      "submission_url": "https://rawfury.com/developers/",
+      "official_http_status": 403,
+      "submission_http_status": 403,
+      "url_check_status": "waf_protected_live",
+      "verified_date": "2026-12-09",
+      "source_note": "Raw Fury publicly shares developer resources and publishing contract templates."
+    },
+    {
+      "id": "PUB-003",
+      "name": "Hooded Horse",
+      "entry_type": "Publisher",
+      "region": "US / Global",
+      "funding_range": "$100,000 - $2,000,000+ (case-by-case)",
+      "funding_tier": "AA / Scale ($500k+)",
+      "equity_or_recoup": "Revenue share (65% to developer publicly highlighted; no forced recoup on many deals)",
+      "engines_accepted": [
+        "Unreal",
+        "Unity",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Strategy",
+        "City Builder",
+        "Tactical RPG",
+        "4X",
+        "Simulation"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Console"
+      ],
+      "demo_requirement": "Playable prototype / vertical slice + Pitch deck",
+      "typical_response_window": "1-3 weeks (typical)",
+      "notable_titles_or_focus": "Manor Lords, Against the Storm, Terra Invicta, Workers & Resources, Norland",
+      "official_url": "https://hoodedhorse.com/",
+      "submission_url": "https://hoodedhorse.com/publishing/",
+      "official_http_status": 403,
+      "submission_http_status": 403,
+      "url_check_status": "waf_protected_live",
+      "verified_date": "2026-12-09",
+      "source_note": "Leading deep strategy, city-builder & tactical RPG publisher."
+    },
+    {
+      "id": "PUB-004",
+      "name": "Fellow Traveller",
+      "entry_type": "Publisher",
+      "region": "Australia / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup (focus on narrative indie games)",
+      "engines_accepted": [
+        "Unity",
+        "Godot",
+        "Unreal",
+        "Ink / Custom"
+      ],
+      "genres_focus": [
+        "Narrative",
+        "Adventure",
+        "RPG",
+        "Visual Novel",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable slice or narrative prototype + Pitch deck",
+      "typical_response_window": "3-6 weeks (typical)",
+      "notable_titles_or_focus": "Citizen Sleeper, Paradise Killer, 1000xRESIST, Genesis Noir, Suzerain",
+      "official_url": "https://www.fellowtraveller.games/",
+      "submission_url": "https://www.fellowtraveller.games/developers/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Dedicated narrative-driven indie games label & LudoNarraCon organizer."
+    },
+    {
+      "id": "PUB-005",
+      "name": "Finji",
+      "entry_type": "Publisher",
+      "region": "US / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Co-development & Publishing (studio-first terms)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Adventure",
+        "Action",
+        "Narrative",
+        "Puzzle",
+        "Atmospheric"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable build + Pitch deck + Team background",
+      "typical_response_window": "4-8 weeks (typical)",
+      "notable_titles_or_focus": "Tunic, Night in the Woods, Chicory: A Colorful Tale, I Was a Teenage Exocolonist",
+      "official_url": "https://finji.co/",
+      "submission_url": "https://finji.co/pitches.html",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Boutique indie studio and publisher known for critically acclaimed releases."
+    },
+    {
+      "id": "PUB-006",
+      "name": "Annapurna Interactive",
+      "entry_type": "Publisher",
+      "region": "US / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "AA / Scale ($500k+)",
+      "equity_or_recoup": "Full project financing / Revenue share",
+      "engines_accepted": [
+        "Unreal",
+        "Unity",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Narrative",
+        "Adventure",
+        "Artistic",
+        "Puzzle",
+        "Action"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "PlayStation",
+        "Xbox",
+        "Switch",
+        "Mobile"
+      ],
+      "demo_requirement": "Playable prototype + Vision deck + Gameplay capture",
+      "typical_response_window": "4-8 weeks (typical)",
+      "notable_titles_or_focus": "Stray, Outer Wilds, Neon White, Cocoon, Lorelei and the Laser Eyes",
+      "official_url": "https://annapurnainteractive.com/",
+      "submission_url": "https://annapurnainteractive.com/about",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "High-craft auteur indie publisher backed by Annapurna Pictures."
+    },
+    {
+      "id": "PUB-007",
+      "name": "Team17",
+      "entry_type": "Publisher",
+      "region": "UK / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "AA / Scale ($500k+)",
+      "equity_or_recoup": "Revenue share / Recoup (full QA, localization, console porting)",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Co-op",
+        "Action",
+        "Simulation",
+        "Roguelike",
+        "Metroidvania"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable vertical slice + Pitch deck + Budget breakdown",
+      "typical_response_window": "2-6 weeks (typical)",
+      "notable_titles_or_focus": "DREDGE, Blasphemous, Overcooked!, Hell Let Loose, Golf With Your Friends",
+      "official_url": "https://www.team17.com/",
+      "submission_url": "https://www.team17.com/pitch-your-game/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Established UK indie label with full console porting & QA infrastructure."
+    },
+    {
+      "id": "PUB-008",
+      "name": "tinyBuild",
+      "entry_type": "Publisher",
+      "region": "US / EU / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker"
+      ],
+      "genres_focus": [
+        "Action",
+        "Survival",
+        "Horror",
+        "Multiplayer",
+        "Sandbox"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable build / Steam demo + Gameplay video",
+      "typical_response_window": "2-4 weeks (typical)",
+      "notable_titles_or_focus": "Hello Neighbor, Graveyard Keeper, Potion Craft, Streets of Rogue, Kill It With Fire",
+      "official_url": "https://www.tinybuild.com/",
+      "submission_url": "https://www.tinybuild.com/contact",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Creator-friendly indie publisher strong in streamer-friendly & sandbox titles."
+    },
+    {
+      "id": "PUB-009",
+      "name": "Playism",
+      "entry_type": "Publisher",
+      "region": "APAC (Japan) / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Localization & Asia/Global publishing",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker",
+        "RPG Maker"
+      ],
+      "genres_focus": [
+        "Action",
+        "Metroidvania",
+        "Horror",
+        "Adventure",
+        "RPG"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable demo + Pitch summary (EN/JP/CN accepted)",
+      "typical_response_window": "2-6 weeks (typical)",
+      "notable_titles_or_focus": "Signalis (JP), Gnosia, Ib, Bright Memory, Record of Lodoss War: Deedlit",
+      "official_url": "https://playism.com/en/",
+      "submission_url": "https://playism.com/en/contact/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Premier Japan-based global indie publisher bridging Western and Asian markets."
+    },
+    {
+      "id": "PUB-010",
+      "name": "Chucklefish",
+      "entry_type": "Publisher",
+      "region": "UK / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup (developer retains IP)",
+      "engines_accepted": [
+        "Unity",
+        "Godot",
+        "GameMaker",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Pixel Art",
+        "RPG",
+        "Strategy",
+        "Simulation",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox",
+        "Mobile"
+      ],
+      "demo_requirement": "Playable prototype + Pitch deck + Estimated budget",
+      "typical_response_window": "3-6 weeks (typical)",
+      "notable_titles_or_focus": "Wargroove, Eastward, Wildfrost, Starbound, Witchbrook",
+      "official_url": "https://chucklefish.org/",
+      "submission_url": "https://chucklefish.org/publishing-with-chucklefish/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "UK indie studio & publisher focused on charming pixel-art, strategy & RPG games."
+    },
+    {
+      "id": "PUB-011",
+      "name": "Curve Games",
+      "entry_type": "Publisher",
+      "region": "UK / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "AA / Scale ($500k+)",
+      "equity_or_recoup": "Revenue share / Recoup",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "Custom"
+      ],
+      "genres_focus": [
+        "Multiplayer",
+        "Simulation",
+        "Action",
+        "Physics",
+        "Party"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable build + Pitch deck + Roadmap",
+      "typical_response_window": "2-6 weeks (typical)",
+      "notable_titles_or_focus": "Human: Fall Flat, For The King, Dungeons of Hinterberg, The Ascent",
+      "official_url": "https://curvegames.com/",
+      "submission_url": "https://curvegames.com/pitch-your-game/",
+      "official_http_status": 202,
+      "submission_http_status": 202,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "UK publisher specializing in high-replayability multiplayer, sim & action indies."
+    },
+    {
+      "id": "PUB-012",
+      "name": "No More Robots",
+      "entry_type": "Publisher",
+      "region": "UK / Global",
+      "funding_range": "Undisclosed / Case-by-case",
+      "funding_tier": "Indie ($50k-$500k)",
+      "equity_or_recoup": "Revenue share / Recoup",
+      "engines_accepted": [
+        "Unity",
+        "Unreal",
+        "Godot",
+        "GameMaker"
+      ],
+      "genres_focus": [
+        "Simulation",
+        "Sports",
+        "Management",
+        "Experimental",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC (Steam)",
+        "Switch",
+        "PlayStation",
+        "Xbox"
+      ],
+      "demo_requirement": "Playable prototype + Short pitch video/deck",
+      "typical_response_window": "1-3 weeks (typical)",
+      "notable_titles_or_focus": "Descenders, Hypnospace Outlaw, Let's Build a Zoo, Yes Your Grace, Little Rocket Lab",
+      "official_url": "https://nomorerobots.io/",
+      "submission_url": "https://nomorerobots.io/",
+      "official_http_status": 200,
+      "submission_http_status": 200,
+      "url_check_status": "live_ok",
+      "verified_date": "2026-12-09",
+      "source_note": "Fast-moving UK indie label known for viral marketing & quirky sim/management hits."
+    }
+  ]
+}
