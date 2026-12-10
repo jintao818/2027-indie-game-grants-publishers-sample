@@ -1,5 +1,9 @@
 # 2027 Verified Indie Game Publishers & Non-Dilutive Grants (Free 20% Sample)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Dead Links](https://img.shields.io/badge/Verified%20URLs-0%20Dead%20Links-brightgreen.svg)](sample_22_entries.csv)
+[![Full Dataset](https://img.shields.io/badge/Full%20Offline%20App-112%20Entries%20%2413.30%20(-30%25)-FA5C5C.svg)](https://jintaoauto.itch.io/indie-game-publishers-grants-2027)
+
 A curated, **HTTP-verified (0 dead links)** sample of **22 active indie game grants & publishers** heading into 2027—extracted from the full **112-entry verified interactive desktop/browser dataset**.
 
 No scraped dead forms. No fabricated funding figures—publishers without publicly fixed check sizes are honestly marked `Undisclosed / Case-by-case`.
