@@ -1,5 +1,8 @@
 # 2027 Verified Indie Game Publishers & Non-Dilutive Grants (Free 20% Sample)
 
+> **Evaluation Preview -> Commercial Pro Packs ($4.99–$13.30):** This MIT repository provides a 20% evaluation slice. Unlock the **full 112-entry verified Grants & Publishers App ($13.30 -30%)** or our **watermark-free Commercial 260-WAV Zero-AI DSP Audio Pro Pack ($4.99–$9.90) & LoopCraft Power Bundle ($11.99)** on [itch.io](https://jintaoauto.itch.io/cyber-horror-scifi-sfx-free-starter?utm_source=github&utm_medium=readme&utm_campaign=diagnostic_paywall).
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Dead Links](https://img.shields.io/badge/Verified%20URLs-0%20Dead%20Links-brightgreen.svg)](sample_22_entries.csv)
 [![Full Dataset](https://img.shields.io/badge/Full%20Offline%20App-112%20Entries%20%2413.30%20(-30%25)-FA5C5C.svg)](https://jintaoauto.itch.io/indie-game-publishers-grants-2027)
