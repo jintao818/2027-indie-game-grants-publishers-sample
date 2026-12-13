@@ -8,6 +8,22 @@ A curated, **HTTP-verified (0 dead links)** sample of **22 active indie game gra
 
 No scraped dead forms. No fabricated funding figures—publishers without publicly fixed check sizes are honestly marked `Undisclosed / Case-by-case`.
 
+
+## Bonus for Indie Game Devs: Non-AI Procedural Audio & Loop Tools (Free vs. Pro)
+
+Building for an anti-GenAI Game Jam or Steam release? Try our zero-AI deterministic DSP soundboard & seamless reverb-tail music looper directly in your browser (zero upload):
+
+| Feature | Free Starter ($0) | LoopCraft Pro ($7.49 -50%) | 260-WAV Pro Pack ($9.90) | Power Bundle ($11.99) |
+| :--- | :---: | :---: | :---: | :---: |
+| **48kHz / 24-bit Non-AI DSP WAVs** | 12 WAVs | Browser Demo + Offline Synth | **260 WAVs (16 Folders)** | **260 WAVs + 60-SFX Toolkit** |
+| **Seamless Reverb-Tail Music Looper** | 2 preview loops | **Unlimited Offline Export + LUFS** | **26 Seamless Loops** | **26 Loops + LoopCraft Pro App** |
+| **RetroVoice NPC Dialogue Blip Synth** | Live preview | **Unlimited Presets + Scripts** | **Offline Studio + 6 Engine Scripts** | **Full Studio + Standalone LoopCraft Pro** |
+| **Commercial / Steam / Zero-AI License** | Yes (Starter) | **Lifetime Commercial (Pay Once)** | **Full Commercial + Zero-AI Cert** | **Full Commercial Bundle (Save 52%)** |
+
+- **Free 12-WAV Starter & $9.90 Pro Pack**: https://jintaoauto.itch.io/cyber-horror-scifi-sfx-free-starter?utm_source=github&utm_medium=readme&utm_campaign=indie_audio_table
+- **LoopCraft & RetroVoice Studio ($7.49 -50%)**: https://jintaoauto.itch.io/loopcraft-retrovoice-studio?utm_source=github&utm_medium=readme&utm_campaign=indie_audio_table
+- **Full 112-Entry Verified Grants & Publishers App ($13.30 -30%)**: https://jintaoauto.itch.io/indie-game-publishers-grants-2027?utm_source=github&utm_medium=readme&utm_campaign=indie_audio_table
+
 ## Free 20% Sample Preview (`10` Non-Dilutive Grants + `12` Verified Publishers)
 
 | Name | Type | Region / Scope | Funding / Ticket | Official URL |
